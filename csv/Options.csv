@@ -8,8 +8,8 @@ Map Settings,,"For help, see tutorial in HandsOnDataViz.org"
 Basemap Tiles,CartoDB.Positron,Select basemap. See Carto API or Stadia domain-based authentication.
 Basemap Tiles API Key,cb1_3z9t_1_fa5739ab00708764b9cdcc96,"If required, GET YOUR OWN API KEY to display basemap tiles"
 Zoom Controls,bottomright,
-Narrative Background Color,,
-Narrative Text Color,,
+Narrative Background Color,Black,
+Narrative Text Color,White,
 Narrative Link Color,,
 Active Chapter Background Color,,
 Media Container Height,300,"Maximum height of the image, in pixels. 200 is default. The image will be fit into the container with its proportions kept (it won't be skewed)."
