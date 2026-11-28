@@ -8,7 +8,7 @@ Map Settings,,"For help, see tutorial in HandsOnDataViz.org"
 Basemap Tiles,CartoDB.Positron,Select basemap. See Carto API or Stadia domain-based authentication.
 Basemap Tiles API Key,cb1_3z9t_1_fa5739ab00708764b9cdcc96,"If required, GET YOUR OWN API KEY to display basemap tiles"
 Zoom Controls,bottomright,
-Narrative Background Color,Black,
+Narrative Background Color,,
 Narrative Text Color,,
 Narrative Link Color,,
 Active Chapter Background Color,,
