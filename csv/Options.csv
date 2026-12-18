@@ -2,7 +2,7 @@ Setting,Customize,Hints
 Storymap Info,,"For help, see tutorial in HandsOnDataViz.org"
 Storymap Title,Ernstine Hayes Map,
 Storymap Subtitle,A 2026 Energy Afterlives 360 project,"Add your subtitle, or delete that portion"
-Storymap Logo,media/logo.jpg,
+Storymap Logo,media/logo.JPG,
 Google Analytics Tracking ID,,Sample format: UA-5488840-29
 Map Settings,,"For help, see tutorial in HandsOnDataViz.org"
 Basemap Tiles,Esri.WorldStreetMap,Select basemap. See Carto API or Stadia domain-based authentication.
